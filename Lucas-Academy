@@ -1,0 +1,31 @@
+Lucas-Academy/
+│
+├── index.html
+├── login.html
+├── cadastro.html
+├── dashboard.html
+├── perfil.html
+│
+├── css/
+│   ├── style.css
+│   ├── auth.css
+│   ├── dashboard.css
+│   └── cursos.css
+│
+├── js/
+│   ├── app.js
+│   ├── auth.js
+│   ├── dashboard.js
+│   ├── storage.js
+│   └── cursos.js
+│
+├── assets/
+│   ├── logo.png
+│   ├── imagens/
+│   └── icones/
+│
+└── database/
+    ├── cursos.json
+    ├── html.json
+    ├── css.json
+    └── javascript.json
